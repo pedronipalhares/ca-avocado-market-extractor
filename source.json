@@ -1,0 +1,27 @@
+{
+  "name": "California · Avocado market",
+  "hosts": [
+    "docs.google.com"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ca_avocado_market",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "CA_AVOCADO_CROP_ANNUAL.csv",
+          "CA_AVOCADO_CROP_ANNUAL_STATUS.csv",
+          "CA_AVOCADO_GROWER_PRICES_WEEKLY.csv",
+          "CA_AVOCADO_GROWER_PRICES_WEEKLY_STATUS.csv",
+          "US_AVOCADO_ORIGIN_VOLUME_WEEKLY.csv",
+          "US_AVOCADO_ORIGIN_VOLUME_WEEKLY_STATUS.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
